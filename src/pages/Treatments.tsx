@@ -18,8 +18,12 @@ export function Treatments() {
       <p className="lead">בקליניקה משולבות שיטות שונות מהרפואה הסינית. בחירת הטיפול נעשית לאחר שיחה והיכרות עם הצרכים, הרקע וההעדפות שלך.</p>
       <div className="detail-list">
         {items.map((x) => (
-          <article className="detail-card" key={x.title}>
-            <div className="detail-card-content">
+          <article
+            className="detail-card"
+            key={x.title}
+            style={{ display: "flex", flexDirection: "column" }}
+          >
+            <div className="detail-card-content" style={{ order: 1 }}>
               <div className="icon-circle">
                 <x.icon />
               </div>
@@ -28,7 +32,14 @@ export function Treatments() {
                 <p>{x.text}</p>
               </div>
             </div>
-            <img className="detail-card-image" src={x.image} alt={x.imageAlt} loading="lazy" decoding="async" />
+            <img
+              className="detail-card-image"
+              src={x.image}
+              alt={x.imageAlt}
+              loading="lazy"
+              decoding="async"
+              style={{ order: 2 }}
+            />
           </article>
         ))}
       </div>

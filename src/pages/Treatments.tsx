@@ -11,9 +11,31 @@ const items = [
 ];
 
 export function Treatments() {
-  return <div className="container page-shell"><p className="eyebrow">שיטות טיפול</p><h1>שיטות הטיפול בקליניקה</h1><p className="lead">בקליניקה משולבות שיטות שונות מהרפואה הסינית. בחירת הטיפול נעשית לאחר שיחה והיכרות עם הצרכים, הרקע וההעדפות שלך.</p>
-    <div className="detail-list">{items.map(x=><article className="detail-card" key={x.title}><img className="detail-card-image" src={x.image} alt={x.imageAlt} loading="lazy" decoding="async"/><div className="detail-card-content"><div className="icon-circle"><x.icon/></div><div><h2>{x.title}</h2><p>{x.text}</p></div></div></article>)}</div>
-    <div className="notice"><strong>חשוב לדעת:</strong> המידע באתר הוא כללי ואינו מהווה אבחון, ייעוץ או הבטחה לתוצאה רפואית. הרפואה הסינית אינה תחליף לבירור או לטיפול רפואי. יש להתייעץ עם רופא/ה לגבי מצב רפואי, תרופות או שינוי בטיפול קיים.</div>
-    <Link className="button button-primary" to="/contact">לשאלות ולתיאום פגישה</Link>
-  </div>;
+  return (
+    <div className="container page-shell">
+      <p className="eyebrow">שיטות טיפול</p>
+      <h1>שיטות הטיפול בקליניקה</h1>
+      <p className="lead">בקליניקה משולבות שיטות שונות מהרפואה הסינית. בחירת הטיפול נעשית לאחר שיחה והיכרות עם הצרכים, הרקע וההעדפות שלך.</p>
+      <div className="detail-list">
+        {items.map((x) => (
+          <article className="detail-card" key={x.title}>
+            <div className="detail-card-content">
+              <div className="icon-circle">
+                <x.icon />
+              </div>
+              <div>
+                <h2>{x.title}</h2>
+                <p>{x.text}</p>
+              </div>
+            </div>
+            <img className="detail-card-image" src={x.image} alt={x.imageAlt} loading="lazy" decoding="async" />
+          </article>
+        ))}
+      </div>
+      <div className="notice">
+        <strong>חשוב לדעת:</strong> המידע באתר הוא כללי ואינו מהווה אבחון, ייעוץ או הבטחה לתוצאה רפואית. הרפואה הסינית אינה תחליף לבירור או לטיפול רפואי. יש להתייעץ עם רופא/ה לגבי מצב רפואי, תרופות או שינוי בטיפול קיים.
+      </div>
+      <Link className="button button-primary" to="/contact">לשאלות ולתיאום פגישה</Link>
+    </div>
+  );
 }

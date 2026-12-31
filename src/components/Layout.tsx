@@ -14,7 +14,7 @@ export function Layout() {
     <a className="skip-link" href="#main-content">דלג לתוכן המרכזי</a>
     <header className="site-header">
       <div className="container header-inner">
-        <Link to="/" className="brand" aria-label={`${BRAND_NAME} – לדף הבית`}>{BRAND_NAME}<small>באר שבע</small></Link>
+        <Link to="/" className="brand" aria-label={`${BRAND_NAME} – לדף הבית`}><img className="brand-logo" src="/media/logo.webp" alt=""/><span className="brand-copy">{BRAND_NAME}<small>באר שבע</small></span></Link>
         <button className="menu-toggle" aria-label={menuOpen ? "סגירת תפריט" : "פתיחת תפריט"} aria-expanded={menuOpen} aria-controls="main-nav" onClick={()=>setMenuOpen(v=>!v)}>
           {menuOpen ? <X/> : <Menu/>}
         </button>
@@ -27,7 +27,7 @@ export function Layout() {
     <main id="main-content" tabIndex={-1}><Outlet/></main>
     <footer className="site-footer">
       <div className="container footer-grid">
-        <div><strong>{BRAND_NAME}</strong><p>מידע על שיטות טיפול ויצירת קשר בקליניקה בבאר שבע.</p></div>
+        <div><strong>{BRAND_NAME}</strong><p>דיקור סיני, צמחי מרפא, טווינא, כוסות רוח, מוקסה ותזונה סינית בבאר שבע.</p></div>
         <div><strong>ניווט ומידע</strong><Link to="/privacy-policy">מדיניות פרטיות</Link><Link to="/terms">תנאי שימוש והבהרה רפואית</Link><Link to="/accessibility">הצהרת נגישות</Link><Link to="/cookies">מדיניות עוגיות</Link>
           <button className="text-button" onClick={()=>setCookieOpen(true)}><Settings2 size={15}/> ניהול העדפות עוגיות</button></div>
         <div><strong>יצירת קשר</strong><a href="tel:+972545899953">054-5899953</a><a href="mailto:elirandikur@gmail.com">elirandikur@gmail.com</a><span>גבריהו חיים 5, באר שבע</span></div>

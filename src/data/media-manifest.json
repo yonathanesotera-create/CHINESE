@@ -1,25 +1,19 @@
 {
   "images": [
-    {
-      "id": "hero",
-      "src": "/media/clinic-hero-placeholder.webp",
-      "alt": "חלל הקליניקה – יש להחליף בתצלום אמיתי ומאושר",
-      "aspectRatio": "4:3",
-      "status": "placeholder"
-    },
-    {
-      "id": "treatment-room",
-      "src": "/media/treatment-room-placeholder.webp",
-      "alt": "חדר הטיפולים בקליניקה – יש להחליף בתצלום אמיתי ומאושר",
-      "aspectRatio": "4:3",
-      "status": "placeholder"
-    },
-    {
-      "id": "herbs",
-      "src": "/media/herbs-placeholder.webp",
-      "alt": "צמחי מרפא המשמשים להמחשה בלבד – יש להחליף בתצלום מתאים",
-      "aspectRatio": "4:3",
-      "status": "placeholder"
-    }
+    { "id": "hero", "src": "/media/hero.webp", "alt": "טיפול בדיקור סיני בקליניקה", "aspectRatio": "16:9", "status": "provided" },
+    { "id": "logo", "src": "/media/logo.webp", "alt": "לוגו אלירן כהן – רפואה סינית", "aspectRatio": "1:1", "status": "provided" },
+    { "id": "clinic", "src": "/media/clinic.webp", "alt": "חדר הטיפולים בקליניקה", "aspectRatio": "16:10", "status": "provided" },
+    { "id": "acupuncture", "src": "/media/acupuncture.webp", "alt": "דיקור סיני", "aspectRatio": "4:3", "status": "provided" },
+    { "id": "tuina", "src": "/media/tuina.webp", "alt": "טווינא", "aspectRatio": "4:3", "status": "provided" },
+    { "id": "cupping", "src": "/media/cupping.webp", "alt": "כוסות רוח", "aspectRatio": "4:3", "status": "provided" },
+    { "id": "moksa", "src": "/media/moksa.webp", "alt": "מוקסה", "aspectRatio": "4:3", "status": "provided" },
+    { "id": "food", "src": "/media/food.webp", "alt": "צמחי מרפא ותזונה סינית", "aspectRatio": "4:3", "status": "provided" }
+{
+  "id": "profile-eliran",
+  "src": "/media/profile-eliran.webp",
+  "alt": "אלירן כהן, מטפל ברפואה סינית",
+  "aspectRatio": "3:4",
+  "status": "provided"
+}
   ]
 }

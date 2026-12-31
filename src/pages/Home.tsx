@@ -17,7 +17,7 @@ export function Home() {
   return <>
     <section className="hero"><div className="container hero-grid"><div>
       <p className="eyebrow">רפואה סינית בבאר שבע</p>
-      <h1>להקשיב לגוף,<br/><em>מצא את האיזון שלך</em></h1>
+      <h1>להקשיב לגוף,<br/><em>למצוא את האיזון שלך</em></h1>
       <p className="hero-copy">אלירן כהן – רפואה סינית. מגוון שיטות טיפול המותאמות לאדם ולצרכיו, בגישה אישית המשלבת אבחון מדוייק, הקשבה, בירור והתאמה לשיטת הטיפול.</p>
       <div className="hero-actions"><Link className="button button-primary" to="/contact">לתיאום פגישה <ArrowLeft size={18}/></Link><Link className="button button-outline" to="/treatments">להיכרות עם שיטות הטיפול</Link></div>
     </div><div className="hero-visual"><ClinicImage src="/media/hero.png" alt="טיפול בדיקור סיני" className="hero-image"/></div></div></section>

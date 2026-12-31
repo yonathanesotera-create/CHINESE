@@ -1,7 +1,8 @@
 import { useState } from "react";
 import type { FormEvent } from "react";
 import { Link } from "react-router-dom";
-import { ContactFormValues, validateContactForm, submitContactForm } from "../lib/forms";
+import { validateContactForm, submitContactForm } from "../lib/forms";
+import type { ContactFormValues } from "../lib/forms";
 const initial: ContactFormValues = {fullName:"",phone:"",inquiryType:"",message:"",consent:false};
 export function ContactForm() {
   const [values,setValues] = useState(initial);

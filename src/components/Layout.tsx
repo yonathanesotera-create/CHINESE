@@ -14,7 +14,7 @@ export function Layout() {
     <a className="skip-link" href="#main-content">דלג לתוכן המרכזי</a>
     <header className="site-header">
       <div className="container header-inner">
-        <Link to="/" className="brand" aria-label={`${BRAND_NAME} – לדף הבית`}><img className="brand-logo" src="/media/logo.webp" alt=""/><span className="brand-copy">{BRAND_NAME}<small>באר שבע</small></span></Link>
+        <Link to="/" className="brand" aria-label={`${BRAND_NAME} – לדף הבית`}><img className="brand-logo" src="/media/logo.png" alt=""/><span className="brand-copy">{BRAND_NAME}<small>באר שבע</small></span></Link>
         <button className="menu-toggle" aria-label={menuOpen ? "סגירת תפריט" : "פתיחת תפריט"} aria-expanded={menuOpen} aria-controls="main-nav" onClick={()=>setMenuOpen(v=>!v)}>
           {menuOpen ? <X/> : <Menu/>}
         </button>

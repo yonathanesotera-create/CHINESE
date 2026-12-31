@@ -3,4 +3,10 @@ import ReactDOM from "react-dom/client";
 import App from "./App";
 import "./styles/tokens.css";
 import "./styles/global.css";
-ReactDOM.createRoot(document.getElementById("root")!).render(<StrictMode><App/></StrictMode>);
+
+const root = document.getElementById("root")!;
+const app = <StrictMode><App /></StrictMode>;
+
+// בפרודקשן ה-HTML כבר קיים; בפיתוח ה-root ריק
+if (root.hasChildNodes()) ReactDOM.hydrateRoot(root, app);
+else ReactDOM.createRoot(root).render(app);

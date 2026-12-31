@@ -6,7 +6,7 @@ import { ADDRESS, MAPS_URL } from "../lib/constants";
 
 const treatments = [
   { icon: Activity, image: "/media/acupuncture.png", imageAlt: "טיפול בדיקור סיני בקליניקה", title: "דיקור סיני", desc: "טיפול באמצעות מחטים דקות וסטריליות בנקודות דיקור נבחרות, בהתאם לצרכים ולמצב האישי." },
-  { icon: Leaf, image: "/media/food.png", imageAlt: "מבחר צמחי מרפא ותבלינים סיניים", title: "צמחי מרפא סיניים", desc: "פורמולות צמחים בהתאמה אישית, בצורת כמוסות, אבקה או תמצית, לאחר בירור והתאמה מקצועית." },
+  { icon: Leaf, image: "/media/herbs.png", imageAlt: "מבחר צמחי מרפא ותבלינים סיניים", title: "צמחי מרפא סיניים", desc: "פורמולות צמחים בהתאמה אישית, בצורת כמוסות, אבקה או תמצית, לאחר בירור והתאמה מקצועית." },
   { icon: HandHeart, image: "/media/tuina.png", imageAlt: "טיפול טווינא במגע", title: "טווינא", desc: "טיפול במגע הכולל לחיצות, עיסוי ומתיחות עדינות, בהתאם למצב השרירים והמפרקים." },
   { icon: Droplets, image: "/media/cupping.png", imageAlt: "טיפול בכוסות רוח", title: "כוסות רוח", desc: "שימוש בכוסות היוצרות ואקום עדין על פני העור כחלק מטיפול במגע ובהתאם להתאמה האישית." },
   { icon: Flame, image: "/media/moksa.png", imageAlt: "טיפול מוקסה בחימום עדין", title: "מוקסה", desc: "חימום נקודות ואזורים נבחרים באמצעות צמח הלענה הסינית, תוך הקפדה על בטיחות והתאמה." },

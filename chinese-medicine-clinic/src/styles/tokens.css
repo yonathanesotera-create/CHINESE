@@ -1,0 +1,22 @@
+:root {
+  /* Approved Brand Tokens */
+  --color-primary: #7257b6;
+  --color-secondary: #6d8e5f;
+  --color-moss: #85ac2e;
+  --color-accent: #eecc66;
+  --color-earth: #72580b;
+
+  /* Audited Accessible Layer (WCAG 2.1 AA/AAA) */
+  --color-surface: #faf9f6;
+  --color-card-bg: #ffffff;
+  --color-text: #1e1a0d;
+  --color-secondary-text: #446038;
+  --color-on-primary: #ffffff;
+  --color-on-accent: #1e1a0d;
+  --color-on-moss: #1e1a0d;
+  --color-whatsapp-bg: #1e6b3a;
+  --color-whatsapp-text: #ffffff;
+  --radius: 12px;
+  --shadow: 0 12px 34px rgba(30, 26, 13, .08);
+  --content-width: 1120px;
+}

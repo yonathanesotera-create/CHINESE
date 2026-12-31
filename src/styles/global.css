@@ -134,7 +134,7 @@ h3{font-size:1.25rem}
 .treatment-card-image{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius) var(--radius) 0 0;margin-bottom:1.2rem}
 .treatment-card .icon-circle,.treatment-card h3,.treatment-card p,.treatment-card>a{margin-inline:1.5rem}
 .treatment-card .card-number{inset-inline-end:1.5rem;top:auto;margin-top:0}
-.detail-card{grid-template-columns:minmax(180px,260px) 1fr;align-items:center;padding:1rem;gap:1.5rem}
+.detail-card{grid-template-columns:1fr minmax(180px,260px);align-items:center;padding:1rem;gap:1.5rem}
 .detail-card-image{width:100%;height:190px;object-fit:cover;border-radius:calc(var(--radius) - 6px)}
 .detail-card-content{display:flex;align-items:flex-start;gap:1rem}
 .detail-card-content .icon-circle{flex:0 0 auto}

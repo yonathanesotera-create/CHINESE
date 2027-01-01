@@ -15,7 +15,7 @@ import { ADDRESS, MAPS_URL } from "../lib/constants";
 
 const treatments = [
   {
-    icon: Sparkles,
+    icon: Activity,
     image: "/media/acupuncture.png",
     imageAlt: "טיפול בדיקור סיני בקליניקה",
     title: "דיקור סיני",

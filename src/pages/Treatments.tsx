@@ -3,7 +3,7 @@ import { Sparkles, Leaf, Sprout, CircleDot, Flame, Utensils } from "lucide-react
 
 const items = [
   {
-    icon: Sparkles,
+    icon: Activity,
     image: "/media/acupuncture.png",
     imageAlt: "דיקור סיני",
     title: "דיקור סיני (Acupuncture)",

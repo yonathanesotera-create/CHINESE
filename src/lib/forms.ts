@@ -16,7 +16,8 @@ export async function submitContactForm(values: ContactFormValues): Promise<void
   const endpoint = import.meta.env.VITE_FORM_ENDPOINT as string | undefined;
   if (!endpoint) throw new Error("טופס הפנייה עדיין אינו מחובר. אפשר ליצור קשר בטלפון, בדוא״ל או בוואטסאפ.");
   const response = await fetch(endpoint, {
-    method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
+    method: "POST",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
     body: JSON.stringify({ ...values, source: "website", submittedAt: new Date().toISOString() })
   });
   if (!response.ok) throw new Error("לא ניתן לשלוח כרגע את הטופס. אפשר לנסות שוב או ליצור קשר ישירות.");

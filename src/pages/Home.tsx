@@ -6,7 +6,7 @@ import {
   Sprout,
   CircleDot,
   Flame,
-  BowlFood,
+  Utensils,
   MapPin,
 } from "lucide-react";
 import { ContactForm } from "../components/ContactForm";
@@ -50,7 +50,7 @@ const treatments = [
     desc: "חימום נקודות ואזורים נבחרים באמצעות צמח הלענה הסינית, תוך הקפדה על בטיחות והתאמה.",
   },
   {
-    icon: BowlFood,
+    icon: Utensils,
     image: "/media/food.png",
     imageAlt: "מבחר חומרי גלם וצמחי מרפא בגישה התזונתית הסינית",
     title: "תזונה סינית",

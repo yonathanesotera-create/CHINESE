@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Sparkles, Leaf, Sprout, CircleDot, Flame, Utensils } from "lucide-react";
+import { Activity, Leaf, Sprout, CircleDot, Flame, Utensils } from "lucide-react";
 
 const items = [
   {

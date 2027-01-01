@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://elirandikur.vercel.app/sitemap.xml
+Sitemap: https://TBD.example.co.il/sitemap.xml

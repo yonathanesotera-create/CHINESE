@@ -35,6 +35,13 @@ export function validateContactForm(values: ContactFormValues): ContactFormError
   return errors;
 }
 
+function createSubmissionId(): string {
+  if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") {
+    return crypto.randomUUID();
+  }
+  return `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
+}
+
 export async function submitContactForm(values: ContactFormValues): Promise<void> {
   const endpoint = import.meta.env.VITE_FORM_ENDPOINT as string | undefined;
 
@@ -48,24 +55,13 @@ export async function submitContactForm(values: ContactFormValues): Promise<void
     ...values,
     source: "website",
     submittedAt: new Date().toISOString(),
+    submissionId: createSubmissionId(),
   });
 
-  try {
-    const response = await fetch(endpoint, {
-      method: "POST",
-      headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: payload,
-    });
-
-    if (!response.ok) {
-      throw new Error("bad status");
-    }
-  } catch {
-    await fetch(endpoint, {
-      method: "POST",
-      mode: "no-cors",
-      headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: payload,
-    });
-  }
+  await fetch(endpoint, {
+    method: "POST",
+    mode: "no-cors",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: payload,
+  });
 }

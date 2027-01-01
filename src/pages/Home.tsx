@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import {
   ArrowLeft,
-  Sparkles,
+  Activity,
   Leaf,
   Sprout,
   CircleDot,
